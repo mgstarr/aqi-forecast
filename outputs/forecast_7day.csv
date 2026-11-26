@@ -1,0 +1,8 @@
+Date,Forecast_AQI,CPCB_Category,Alert,Dominant_Pollutant,Advisory,Note
+2024-01-01,255.9,Poor,Yes,PM2.5,"Check FCC regenerator/ESP, sprinkle water on roads, limit coke/catalyst handling","Illustrative, not official IOCL procedure"
+2024-01-02,256.1,Poor,Yes,PM2.5,"Check FCC regenerator/ESP, sprinkle water on roads, limit coke/catalyst handling","Illustrative, not official IOCL procedure"
+2024-01-03,256.4,Poor,Yes,PM2.5,"Check FCC regenerator/ESP, sprinkle water on roads, limit coke/catalyst handling","Illustrative, not official IOCL procedure"
+2024-01-04,256.6,Poor,Yes,PM2.5,"Check FCC regenerator/ESP, sprinkle water on roads, limit coke/catalyst handling","Illustrative, not official IOCL procedure"
+2024-01-05,256.8,Poor,Yes,PM2.5,"Check FCC regenerator/ESP, sprinkle water on roads, limit coke/catalyst handling","Illustrative, not official IOCL procedure"
+2024-01-06,257.0,Poor,Yes,PM2.5,"Check FCC regenerator/ESP, sprinkle water on roads, limit coke/catalyst handling","Illustrative, not official IOCL procedure"
+2024-01-07,257.1,Poor,Yes,PM2.5,"Check FCC regenerator/ESP, sprinkle water on roads, limit coke/catalyst handling","Illustrative, not official IOCL procedure"
